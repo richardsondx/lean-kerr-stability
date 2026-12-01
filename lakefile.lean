@@ -1,7 +1,7 @@
 import Lake
 open Lake DSL
 
-package lean-kerr-stability where
+package «lean-kerr-stability» where
   version := v!"0.1.0"
 
 require mathlib from git

@@ -1,5 +1,10 @@
 # lean-kerr-stability
 
+[![Lean](https://github.com/richardsondx/lean-kerr-stability/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-kerr-stability/actions/workflows/lean.yml)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.23.0-blue)](https://github.com/leanprover/lean4/releases/tag/v4.23.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 This repo states the full nonlinear stability of Kerr black holes in Lean. It proves one small step beyond horizon algebra. The proof of stability stays open.
 
 ## Part of Physics in Lean
