@@ -26,7 +26,7 @@ jobs:
 
       - name: Check for sorry
         run: |
-          if grep -rn "sorry\|admit" lean/; then
+          if grep -rn --include="*.lean" "sorry\|admit" lean/; then
             echo "sorry found, failing"
             exit 1
           fi
